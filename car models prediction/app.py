@@ -6,6 +6,7 @@ import requests
 import numpy as np
 import sklearn
 from sklearn.preprocessing import StandardScaler
+# adding this comment testing purpose
 app = Flask(__name__)
 #model = pickle.load(open('random_forest_regression_model.pkl', 'rb'))
 @app.route('/',methods=['GET'])
@@ -48,6 +49,6 @@ def predict():
             return render_template('index.html',prediction_text="You Can Sell The Car at {}".format(output))
     else:
         return render_template('index.html')
-
 if __name__=="__main__":
     app.run(debug=True)
+
